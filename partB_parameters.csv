@@ -1,0 +1,7 @@
+"Variable","Crop","Paddock","Revenue","Cost","NetProfit","Labour_per_ha","Water_per_ha"
+"xWN","Wheat","North",680,150,530,2,4
+"xWS","Wheat","South",600,150,450,2,4
+"xCN","Canola","North",1000,300,700,5,3
+"xCS","Canola","South",850,300,550,5,3
+"xBN","Barley","North",550,120,430,1.5,2
+"xBS","Barley","South",500,120,380,1.5,2
